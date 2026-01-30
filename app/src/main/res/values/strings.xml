@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">lab1</string>
+    <string name="text_box_msg">Edit This Text</string>
+    <string name="button_msg">Launch Second Activity</string>
+    <string name="display_button_msg">Display Text</string>
+</resources>
